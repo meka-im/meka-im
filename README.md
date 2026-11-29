@@ -1,4 +1,14 @@
-<p align="center"><img src="https://raw.githubusercontent.com/meka-im/meka-im/main/assets/meka-banner.svg?v=20261024-brand2" alt="MEKA - Public data, ready to use." width="100%" /></p>
+<p align="center">
+  <a href="https://meka.im/brand">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://meka.im/brand/meka-lockup-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="https://meka.im/brand/meka-lockup-light.svg">
+      <img src="https://meka.im/brand/meka-lockup-light.svg" alt="MEKA brand guidelines" width="230">
+    </picture>
+  </a>
+</p>
+
+<p align="center">Public data, ready to use.</p>
 
 <p align="center">
   <a href="https://meka.im">Website</a> ·
